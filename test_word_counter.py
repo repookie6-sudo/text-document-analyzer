@@ -75,6 +75,7 @@ class TextAnalyzerTests(unittest.TestCase):
         self.assertIn("Words       : 7", result)
         self.assertIn("Unique words: 6", result)
         self.assertIn("Found: 2", result)
+        self.assertIn("\n\nFound: 2", result)
 
     def test_main_rejects_blank_or_punctuation_only_text(self):
         for text in ("", "   ", "!!!"):

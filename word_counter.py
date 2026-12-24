@@ -72,6 +72,7 @@ def main():
         analyzer.welcome()
         analyzer.report()
         search_word = input("Search word: ")
+        print()
         print("Found:", analyzer.search(search_word))
 
     except (EOFError, KeyboardInterrupt):
